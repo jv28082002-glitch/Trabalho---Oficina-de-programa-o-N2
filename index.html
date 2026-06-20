@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Jogos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU INICIAL -->
+
+    <div id="menu" class="tela">
+
+        <h1>🎮 Portal de Jogos</h1>
+
+        <p>Escolha um jogo:</p>
+
+        <div class="botoes-menu">
+            <button onclick="abrirJogoVelha()">
+                Jogo da Velha
+            </button>
+
+            <button onclick="abrirForca()">
+                Jogo da Forca
+            </button>
+        </div>
+
+    </div>
+
+    <!-- JOGO DA VELHA -->
+
+    <div id="jogoVelha" class="tela oculto">
+
+        <h1>⭕ Jogo da Velha ❌</h1>
+
+        <h2 id="vez">
+            Vez do X
+        </h2>
+
+        <div class="placar">
+
+            <div class="card-placar">
+                X: <span id="placarX">0</span>
+            </div>
+
+            <div class="card-placar">
+                O: <span id="placarO">0</span>
+            </div>
+
+        </div>
+
+        <div class="tabuleiro">
+
+            <div class="casa" data-index="0"></div>
+            <div class="casa" data-index="1"></div>
+            <div class="casa" data-index="2"></div>
+
+            <div class="casa" data-index="3"></div>
+            <div class="casa" data-index="4"></div>
+            <div class="casa" data-index="5"></div>
+
+            <div class="casa" data-index="6"></div>
+            <div class="casa" data-index="7"></div>
+            <div class="casa" data-index="8"></div>
+
+        </div>
+
+        <div class="grupo-botoes">
+
+            <button onclick="reiniciar()">
+                Reiniciar
+            </button>
+
+            <button onclick="voltarMenu()">
+                Menu
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JOGO DA FORCA -->
+
+    <div id="categoriaForca" class="tela oculto">
+
+    <h1>🪢 Jogo da Forca</h1>
+
+    <h2>Escolha uma categoria</h2>
+
+    <div class="categorias">
+
+        <button onclick="iniciarForca('animais')">
+            🐶 Animais
+        </button>
+
+        <button onclick="iniciarForca('frutas')">
+            🍎 Frutas
+        </button>
+
+        <button onclick="iniciarForca('vegetais')">
+            🥬 Vegetais
+        </button>
+
+    </div>
+
+    <button onclick="voltarMenu()">
+        Voltar
+    </button>
+
+</div>
+
+<div id="jogoForca" class="tela oculto">
+
+    <h1>🪢 Jogo da Forca</h1>
+
+    <div class="forca-box">
+
+     <h2 id="categoriaAtual">Categoria:</h2>
+
+     <h3 id="dificuldade">Dificuldade:</h3>
+
+     <div id="tentativas">
+        Tentativas restantes: 6
+     </div>
+
+     <div id="palavra">
+        _
+     </div>
+
+     <input
+     type="text"
+     id="letra"
+     maxlength="1"
+     placeholder="Digite uma letra"
+     onkeydown="if(event.key==='Enter') chutarLetra()">
+
+     <button onclick="chutarLetra()">
+        Chutar
+     </button>
+
+     <div id="letrasUsadas"></div>
+
+    </div>
+
+    <br><br>
+
+    <button onclick="novaPalavra()">
+        Nova Palavra
+    </button>
+
+    <button onclick="voltarCategorias()">
+        Trocar Categoria
+    </button>
+
+</div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

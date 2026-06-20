@@ -1,0 +1,204 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.tela{
+    width:100%;
+    max-width:900px;
+    text-align:center;
+}
+
+.oculto{
+    display:none;
+}
+
+/* TITULOS */
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+p{
+    margin-bottom:20px;
+}
+
+/* MENU */
+
+.botoes-menu{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+/* BOTÕES */
+
+button{
+    border:none;
+    padding:15px 30px;
+    border-radius:12px;
+    background:#3b82f6;
+    color:white;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover{
+    transform:translateY(-4px);
+    background:#2563eb;
+}
+
+.grupo-botoes{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+/* PLACAR */
+
+.placar{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.card-placar{
+    background:rgba(255,255,255,0.1);
+    padding:15px 30px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    font-size:1.2rem;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* TABULEIRO */
+
+.tabuleiro{
+    display:grid;
+    grid-template-columns:repeat(3,120px);
+    gap:10px;
+    justify-content:center;
+    margin:30px auto;
+}
+
+.casa{
+    width:120px;
+    height:120px;
+    background:white;
+    color:#111827;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:3rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.casa:hover{
+    transform:scale(1.05);
+}
+
+/* FORCA */
+
+.forca-box{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:30px;
+    margin-top:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.categorias{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+}
+
+#palavra{
+    margin:30px 0;
+    font-size:2rem;
+    letter-spacing:10px;
+    font-weight:bold;
+}
+
+#tentativas{
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+#dificuldade{
+    color:#facc15;
+    margin-top:10px;
+}
+
+#letra{
+    width:100px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    text-align:center;
+    font-size:1.2rem;
+    margin-right:10px;
+}
+
+#letrasUsadas{
+    margin-top:20px;
+    min-height:30px;
+    font-size:1.1rem;
+    color:#cbd5e1;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:600px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    .tabuleiro{
+        grid-template-columns:repeat(3,90px);
+    }
+
+    .casa{
+        width:90px;
+        height:90px;
+        font-size:2rem;
+    }
+
+    #palavra{
+        font-size:1.5rem;
+        letter-spacing:5px;
+    }
+
+}
